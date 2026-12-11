@@ -157,3 +157,13 @@ button{font-family:inherit;cursor:pointer}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* Phones: the two store buttons side by side (owner request 2026-12-11). */
+@media (max-width:600px){
+  .stores{flex-wrap:nowrap;width:100%}
+  .store{flex:1 1 0;min-width:0;height:54px;padding:0 10px;gap:8px;justify-content:center}
+  .store svg{width:20px;height:22px;flex:none}
+  .store-label small{font-size:10px}
+  .store-label b{font-size:clamp(14px,4.3vw,17px)!important}
+  .cta .stores{max-width:420px}
+}
