@@ -8,7 +8,7 @@ window.SAFHA_T = {
     rest: 'نلقاك غدًا بإذن الله', restSub: 'تُفتح صفحتك التالية عند منتصف الليل',
     how: 'كيف تعمل صفحة', howTitle: 'يومك مع صفحة، من الفجر إلى منتصف الليل',
     steps: [['اقرأ', 'تُفتح لك كل يوم صفحة واحدة من المصحف، بخط واضح وبلا تشتيت.'], ['أتمّ', 'اضغط «أتممت الصفحة» ليُسجَّل وِردك، وتابع تقدّمك نحو الختمة.'], ['استرح', 'تستريح حتى منتصف الليل، ثم تجد صفحة الغد بانتظارك.']],
-    cta: 'ابدأ صفحتك الأولى الليلة', quote: '«أحبُّ الأعمال إلى الله أدومها وإن قلّ»', rights: '© 2026 صفحة. جميع الحقوق محفوظة.', privacy: 'سياسة الخصوصية', terms: 'الشروط والأحكام', contact: 'تواصل معنا' },
+    cta: 'ابدأ صفحتك الأولى الليلة', quote: '«أحبُّ الأعمال إلى الله أدومها وإن قلّ»', rights: '© 2026 صفحة. جميع الحقوق محفوظة.', version: 'الإصدار 1.0.1', privacy: 'سياسة الخصوصية', terms: 'الشروط والأحكام', contact: 'تواصل معنا' },
   en: { title: 'Safha — One page. Every day.', brand: 'Safha', langBtn: 'ع', dl: 'Get the app', badge: 'Your daily Quran wird', h1a: 'One page.', h1b: 'Every day.',
     lead: 'A calm app that opens one page of the Mushaf for you each day, keeps your place, and gently reminds you. A small, steady step that becomes a complete khatma.',
     appTop: 'Download on the', playTop: 'GET IT ON', perks: 'Completely free · No ads · Works offline',
@@ -16,7 +16,7 @@ window.SAFHA_T = {
     rest: 'See you tomorrow', restSub: 'Your next page opens at midnight',
     how: 'How Safha works', howTitle: 'Your day with Safha, from dawn to midnight',
     steps: [['Read', 'Each day one page of the Mushaf opens for you — clear, calm and distraction‑free.'], ['Complete', 'Tap “Page completed” to log your wird and follow your progress toward a khatma.'], ['Rest', 'Rest until midnight, then tomorrow’s page will be waiting for you.']],
-    cta: 'Start your first page tonight', quote: '“The most beloved deeds to Allah are the most consistent, even if small.”', rights: '© 2026 Safha. All rights reserved.', privacy: 'Privacy Policy', terms: 'Terms of Use', contact: 'Contact us' }
+    cta: 'Start your first page tonight', quote: '“The most beloved deeds to Allah are the most consistent, even if small.”', rights: '© 2026 Safha. All rights reserved.', version: 'Version 1.0.1', privacy: 'Privacy Policy', terms: 'Terms of Use', contact: 'Contact us' }
 };
 
 (function () {

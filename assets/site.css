@@ -135,6 +135,7 @@ button{font-family:inherit;cursor:pointer}
 .cta .stores{justify-content:center;margin-top:10px}
 .foot{position:relative;border-top:1px solid rgba(226,190,194,.15);max-width:1180px;margin:0 auto;padding:22px clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:#A08A8C}
 .foot nav{display:flex;flex-wrap:wrap;gap:20px}
+.foot .rights{display:flex;flex-wrap:wrap;column-gap:10px}
 .foot a{color:#A08A8C}.foot a:hover{color:#F8F1EC}
 
 /* legal */
